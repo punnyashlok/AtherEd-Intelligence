@@ -1,0 +1,6 @@
+{
+  "name": "AetherEd Intelligence",
+  "description": "Unified education, student digital twin, academic prediction, and career intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
